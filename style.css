@@ -1,0 +1,638 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    background-color: white;
+    padding-top: 80px;
+    font-family: sans-serif;
+}
+
+header{
+    display: flex;
+    background-color: rgb(246, 244, 244);
+    color: black;
+    width: 100%;
+    overflow: hidden;
+    padding: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.logo{
+    font-size: 5vmin;
+    color: rgb(55, 55, 243);
+    font-weight: bold;
+}
+
+.nav-bar{
+    display: flex;
+    gap: 40px;
+    margin-left: 11rem;
+}
+
+.nav-bar a {
+  gap: 20px;
+  text-decoration: none;
+  color: black;
+  font-size: 3vmin;
+}
+
+.nav-bar a:hover{
+    color: rgb(55, 55, 243);
+}
+
+
+.hero{
+    background: url(images/car\ img.jpg);
+    width: 100%;
+    height: auto;
+    background-repeat: no-repeat;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content{
+  background: rgba(0, 0, 0, 0.6);
+  padding: 3rem;
+  text-align: center;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-content h2{
+    color: white;
+    font-weight: bold;
+    margin-top: 5rem;
+    font-size: 4rem;
+}
+
+.hero-content p{
+    color: white;
+    font-size: 1.5rem;
+    padding: 30px;
+}
+
+
+
+
+button, button:focus {
+  font-size: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 5px;
+  background-color: rgb(88, 88, 255);
+  border: 2px solid rgb(147, 147, 238);
+  color: #fff;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+button:hover {
+  background-color: rgb(147, 147, 238);
+  color: black;
+}
+
+button:active {
+  transform: translateY(2px);
+  box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.3);
+}
+
+.section-1{
+    text-align: center;
+    padding: 20px;
+    background-color: white;
+}
+
+
+.section-1-content h2 {
+  font-size: 6vmin;
+  color: rgb(55, 55, 243);
+  margin-top: 20px;
+}
+
+.section-1-content p {
+  color: rgb(57, 57, 57);
+  font-size: 4vmin;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  gap: 50px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card-container {
+  background: rgb(235, 247, 255);
+  width: 25%;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.08);
+  justify-content: space-around;
+  gap: 40px;
+  text-align: left;
+  height: auto;
+  margin-bottom: 40px;
+  margin-top: 40px;
+}
+
+
+.card-content h4{
+  font-size: 4vmin;
+  color: rgb(25, 25, 153);
+  margin-bottom: 10px;
+}
+
+.card-content p {
+  color: rgb(57, 57, 57);
+  font-size: 3vmin;
+}
+
+.section-2{
+      align-items: center;
+      justify-content: space-around;
+      padding: 50px;
+      background-color: white;
+      flex-wrap: wrap;
+      margin-top: 50px;
+      display: flex;
+    }
+
+    .section-2-content h3{
+        font-size: 6vmin;
+        margin-bottom: 20px;
+        color: rgb(57, 57, 57);
+    }
+
+    .section-2-content p{
+      color: rgb(71, 71, 71);
+      width: 300px;
+      font-size: 3vmin;
+      margin-bottom: 30px;
+    }
+
+    .section-3{
+        background-color: rgb(246, 244, 244);
+    }
+
+   .section-3-card{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    flex-wrap: wrap;
+   }
+
+   .card-title{
+    margin-top: 20px;
+    margin-bottom: 20px;
+   }
+
+   .section-3-card-2{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 60px;
+   }
+
+   .section-3 h2{
+    justify-content: center;
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 90px;
+    color: rgb(0, 0, 0);
+    font-size: 6vmin;
+    margin-bottom: 10px;
+   }
+
+   .para{
+    
+    justify-content: center;
+    text-align: center;
+    color: rgb(65, 64, 64);
+    font-size: 4vmin;
+    margin-bottom: 10px;
+   }
+
+   .section-4 {
+  padding: 20px;
+  background-color: white;
+}
+
+.section-4-content h3 {
+  font-size: 6vmin;
+  color: rgb(55, 55, 243);
+  margin-bottom: 10px;
+  text-align: center;
+  padding: 20px;
+}
+
+.section-4-content p {
+  color: rgb(57, 57, 57);
+  font-size: 1.5rem;
+  margin-bottom: 50px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.section-4-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-self: center;
+  text-align: center;
+}
+
+.section-4-card {
+  background: rgb(250, 249, 249);
+  border-radius: 20px;
+  padding: 40px 25px;
+  width: 33%;
+  box-shadow: 0 10px 10px rgb(205, 205, 205);
+}
+
+
+.icon {
+  background-color: rgb(55, 55, 243);
+  color: white;
+  width: 72px;
+  height: 72px;
+  margin-top: 20px;
+  border-radius: 33px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 4vmin;
+  text-align: center;
+  margin-left: 8rem;
+  margin-bottom: 20px;
+}
+
+.section-4-card h3 {
+  color: rgb(57, 57, 57);
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.section-5{
+    background-color: rgb(246, 244, 244);
+    padding: 20px;
+    margin-top: 60px;
+}
+
+.section-5 h2{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 6vmin;
+}
+
+.section-5 p{
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.section-5-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.section-5-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    width: 90%;
+    height: auto;
+    border: 1px solid black;
+}
+
+.section-5-card p {
+    font-size: 3vmin;
+    margin-bottom: 20px;
+}
+
+.name {
+    color: rgb(36, 36, 36);
+}
+
+.section-6{
+    background-color: rgb(55, 55, 243);
+    padding: 50px;
+    display: flex;
+    color: white;
+    justify-content: center;
+    text-align: center;
+    height: auto;
+    margin-top: 40px;
+}
+
+.footer{
+    background-color: rgb(24, 24, 24);
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 30px;
+    align-items: center;
+}
+
+.footer-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    align-items: center;
+}
+
+.footer-content h2{
+    font-size: 6vmin;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.footer-content p{
+    color: rgb(218, 218, 218);
+}
+
+.links{
+    padding: 1.25rem;
+}
+
+.links h4{
+    color: white;
+}
+
+.links a{
+    color: rgb(218, 218, 218);
+    text-decoration: none;
+    font-size: 3vmin;
+}
+
+.connect{
+    padding: 1rem;
+}
+
+.connect h4{
+    color: white;
+}
+
+.connect p{
+    color: rgb(218, 218, 218);
+    font-size: 3vmin;
+}
+
+.copywrite{
+    color: rgb(218, 218, 218);
+    font-size: 4vmin;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+
+
+@media (max-width: 1024px) {
+
+  .nav-bar {
+    gap: 40px;
+    margin-left: 30px;
+  }
+
+  .hero-content h2{
+    font-size: 7vmin;
+  }
+
+  .hero-content p{
+    font-size: 4vmin;
+  }
+
+  .card-container {
+    width: 40%;
+  }
+
+  .section-2 {
+    flex-direction: column;
+    text-align: center;
+    flex-wrap: wrap;
+  }
+
+  .section-2-content p {
+    width: 80%;
+    margin-left: 40px;
+  }
+
+  .section-3-card{
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .section-4-card {
+    width: 46%;
+  }
+
+  .copywrite{
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+ header {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .nav-bar {
+    margin-left: 0;
+    justify-content: center;
+  }
+
+  .nav-bar a{
+    font-size: 1rem;
+  }
+
+  .hero-content h2{
+    font-size: 6vmin;
+  }
+
+  .hero-content p{
+    font-size: 3vmin;
+  }
+
+  .card-container {
+    width: 55%;
+  }
+
+  .section-2 {
+    flex-direction: column;
+    text-align: center;
+    flex-wrap: wrap;
+  }
+
+  .section-2-content p {
+    width: 80%;
+    margin-left: 40px;
+  }
+
+  .section-3-card{
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .section-4-card {
+    width: 77%;
+  }
+
+  .section-4-card h3{
+   font-size: 1.5rem;
+  }
+
+  .icon{
+    text-align: center;
+    justify-content: center;
+  }
+
+  .section-5-container{
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+  }
+
+  .copywrite{
+    font-size: 1rem;
+  }
+}
+
+@media(max-width: 550px){
+ header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .logo {
+    margin: 0;
+  }
+
+  .nav-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    gap: 12px;
+  }
+
+  .nav-bar a {
+    font-size: 1rem;
+    gap: 5px;
+  }
+
+  .hero-content {
+    text-align: center;
+    height: auto;
+  }
+
+
+  .hero-content h2{
+    margin-top: 6rem;
+    font-size: 6vmin;
+  }
+
+  .hero-content p{
+    font-size: 3vmin;
+  }
+
+  .card-container {
+    width: 77%;
+  }
+
+  .section-2 {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .section-2-content p {
+    width: 80%;
+    margin-left: 20px;
+  }
+
+  .section-2-content img{
+    width: 100%;
+    justify-content: center;
+    justify-content: space-around;
+    padding: 20px;
+  }
+
+  .section-3-card{
+    justify-content: center;
+    width: 100%;
+    gap: 30px;
+  }
+
+  .section-3-card-2{
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+  }
+
+  .section-4-card {
+    width: 100%;
+  }
+
+  .section-4-content p{
+    font-size: 1rem;
+  }
+
+  .section-4-card h3{
+   font-size: 1rem;
+  }
+
+  .icon{
+    text-align: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+  }
+
+  .section-5-container{
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+  }
+
+  .section-6-content h2{
+    font-size: 1.5rem;
+  }
+
+  .copywrite{
+    font-size: 1rem;
+  }
+}

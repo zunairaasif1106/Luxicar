@@ -1,0 +1,330 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    background-color: white;
+    padding-top: 80px;
+    font-family: sans-serif;
+}
+
+header{
+    display: flex;
+    background-color: rgb(246, 244, 244);
+    color: black;
+    width: 100%;
+    overflow: hidden;
+    padding: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.logo{
+    font-size: 5vmin;
+    color: rgb(55, 55, 243);
+    font-weight: bold;
+}
+
+.nav-bar{
+    display: flex;
+    gap: 40px;
+    margin-left: 11rem;
+}
+
+.nav-bar a {
+  gap: 20px;
+  text-decoration: none;
+  color: black;
+  font-size: 3vmin;
+}
+
+.nav-bar a:hover{
+    color: rgb(55, 55, 243);
+}
+
+.contact{
+  color: white;
+  background-color: #ffffff; 
+}
+
+.contact-us{
+  align-items: center;
+  justify-content: baseline;
+  text-align: center;
+}
+
+.contact-us h2{
+  font-size: 33px;
+  margin-top: 50px;
+  padding: 10px;
+  color: rgb(55, 55, 243);
+}
+
+.contact-us p{
+  font-size: 30px;
+  margin-bottom: 30px;
+  color: rgb(70, 70, 70);
+}
+
+
+.formsection{
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-bottom: 40px;
+
+}
+
+form {
+  margin-left: 320px;
+  border-radius: 4px;
+  background-color: rgb(203, 203, 203);
+  margin-top: 50px;
+  padding: 22px;
+  width: 550px;
+  height: 500px;
+  align-items: center;
+  padding:50px;
+}
+
+label {display: block;
+font-weight: bold;
+}
+
+input[type=text], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid rgb(203, 203, 203);
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-bottom: 30px;
+  color: black;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: rgb(55, 55, 243);
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border-radius: 34px;
+  border: none;
+  margin-top: 30px;
+}
+
+input[type=submit]:hover {
+  background-color: rgb(128, 223, 255);
+}
+
+
+.footer{
+    background-color: rgb(24, 24, 24);
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 30px;
+    align-items: center;
+}
+
+.footer-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    align-items: center;
+}
+
+.footer-content h2{
+    font-size: 6vmin;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.footer-content p{
+    color: rgb(218, 218, 218);
+}
+
+.links{
+    padding: 1.25rem;
+}
+
+.links h4{
+    color: white;
+}
+
+.links a{
+    color: rgb(218, 218, 218);
+    text-decoration: none;
+    font-size: 3vmin;
+}
+
+.connect{
+    padding: 1rem;
+}
+
+.connect h4{
+    color: white;
+}
+
+.connect p{
+    color: rgb(218, 218, 218);
+    font-size: 3vmin;
+}
+
+.copywrite{
+    color: rgb(218, 218, 218);
+    font-size: 4vmin;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+@media (max-width: 1024px) {
+
+  .nav-bar {
+    gap: 40px;
+    margin-left: 30px;
+  }
+
+  .contact {
+    padding: 20px;
+  }
+
+  .contact-us h2 {
+    font-size: 2rem;
+  }
+
+  .contact-us p {
+    font-size: 1.2rem;
+  }
+
+  form {
+    width: 70%;
+    padding: 20px;
+    margin: auto;
+  }
+
+  input[type=text], 
+  select {
+    font-size: 1rem;
+    padding: 12px;
+  }
+
+  input[type=submit] {
+    font-size: 1rem;
+    padding: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+ header {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .nav-bar {
+    margin-left: 0;
+    justify-content: center;
+  }
+
+  .nav-bar a{
+    font-size: 1rem;
+  }
+
+  .contact {
+    padding: 10px;
+  }
+
+  .contact-us h2 {
+    font-size: 2rem;
+  }
+
+  .contact-us p {
+    font-size: 1.5rem;
+  }
+
+  form {
+    width: 88%;
+    padding: 20px;
+    margin: auto;
+  }
+
+  input[type=text], 
+  select {
+    font-size: 1rem;
+    padding: 12px;
+  }
+
+  input[type=submit] {
+    font-size: 1rem;
+    padding: 14px;
+  }
+}
+
+@media (max-width: 550px) {
+ header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .logo {
+    margin: 0;
+  }
+
+  .nav-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    gap: 12px;
+  }
+
+  .nav-bar a {
+    font-size: 1rem;
+    gap: 5px;
+  }
+
+  .contact {
+    padding: 10px;
+  }
+
+  .contact-us h2 {
+    font-size: 1.5rem;
+  }
+
+  .contact-us p {
+    font-size: 1rem;
+  }
+
+  form {
+    width: 100%;
+    padding: 20px;
+    margin: auto;
+    height: auto;
+  }
+
+  input[type=text], 
+  select {
+    font-size: 1rem;
+    padding: 12px;
+  }
+
+  input[type=submit] {
+    font-size: 1rem;
+    padding: 14px;
+  }
+}
